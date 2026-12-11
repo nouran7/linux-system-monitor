@@ -1,0 +1,11 @@
+process Usage: nouran     10246  100  0.0  12636  4924 pts/0    R+   20:32   0:00 ps aux
+nouran      2647 29.8  4.3 5107968 414916 ?      Rsl  19:00  27:31 /usr/bin/gnome-shell --mode=ubuntu
+nouran      3661  3.1  6.4 12147704 616788 ?     Sl   19:00   2:51 /snap/firefox/8763/usr/lib/firefox/firefox
+nouran     10218  3.0  0.0  10136  3996 pts/0    S+   20:32   0:00 bash system_monitor.sh
+nouran      4515  2.7  6.2 7501240 596536 ?      Sl   19:00   2:30 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:48149 -prefMapHandle 1:293726 -jsInitHandle 2:161776 -parentBuildID 20260814105733 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {9e75a76f-51e8-4d6b-bdd7-037e17e59928} -parentPid 3661 -crashHelperPid 3760 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 8 tab
+nouran     10211  0.9  0.3 476116 30440 ?        SNl  20:32   0:00 /usr/libexec/localsearch-extractor-3 --socket-fd 3
+nouran      5990  0.7  2.5 2781704 248472 ?      Sl   19:02   0:38 /usr/bin/ptyxis --gapplication-service
+root        9380  0.5  0.0      0     0 ?        I    20:12   0:06 [kworker/u16:2-events_unbound]
+root        9259  0.4  0.0      0     0 ?        I    20:09   0:06 [kworker/u16:1-events_power_efficient]
+nouran      3875  0.3  2.0 2731844 201816 ?      Sl   19:00   0:18 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:36990 -prefMapHandle 1:293726 -jsInitHandle 2:161776 -parentBuildID 20260814105733 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {4a5805d8-087e-4834-acc5-58ad73c8880f} -parentPid 3661 -crashHelperPid 3760 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 3 tab
+root        8560  0.2  0.0      0     0 ?        I    19:55   0:04 [kworker/u16:0-events_power_efficient]

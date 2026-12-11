@@ -1,0 +1,123 @@
+2026-12-04T02:41:30.962420+02:00 nouran-Virtual-Machine systemd[3527]: /usr/lib/systemd/user/spice-vdagent.service:23: Unknown key 'StandardError' in section [Install], ignoring.
+2026-12-04T02:41:31.144888+02:00 nouran-Virtual-Machine kernel: audit: type=1400 audit(1796344891.142:266): apparmor="DENIED" operation="getattr" class="file" info="Failed name lookup - disconnected path" error=-13 profile="unprivileged_userns" name="" pid=3586 comm="systemd-detect-" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+2026-12-04T02:41:32.091764+02:00 nouran-Virtual-Machine ubuntu-insights[3553]: 2026/12/04 02:41:32 WARN failed to collect screen info error="failed to run xrandr: exit status 1"
+2026-12-04T02:41:33.267283+02:00 nouran-Virtual-Machine gnome-session-service[3816]: Could not create transient scope for PID 4017: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-12-04T02:41:33.611337+02:00 nouran-Virtual-Machine gsd-sharing[4028]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+2026-12-04T02:41:33.945126+02:00 nouran-Virtual-Machine gsd-usb-protection[4037]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+2026-12-04T02:41:34.106997+02:00 nouran-Virtual-Machine gnome-shell[3840]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2026-12-04T02:41:38.529416+02:00 nouran-Virtual-Machine gnome-shell[4768]: Errors from xkbcomp are not fatal to the X server
+2026-12-04T02:41:38.608991+02:00 nouran-Virtual-Machine gnome-initial-setup[4222]: MESA: error: ZINK: failed to choose pdev
+2026-12-04T02:41:38.623748+02:00 nouran-Virtual-Machine gsd-xsettings[4769]: Failed to get current UI scaling factor: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Name "org.gnome.Mutter.X11" does not exist
+2026-12-04T02:41:38.904540+02:00 nouran-Virtual-Machine gnome-shell[4774]: libEGL warning: DRI3 error: Could not get DRI3 device
+2026-12-04T02:42:00.764768+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T02:42:00.904816+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T02:42:00.956918+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T02:42:01.014025+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T02:42:01.092692+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T02:42:01.164786+02:00 nouran-Virtual-Machine systemd[1]: Failed to start whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T02:42:24.374866+02:00 nouran-Virtual-Machine firefox_firefox.desktop[4950]: MESA: error: ZINK: failed to choose pdev
+2026-12-04T02:42:32.578875+02:00 nouran-Virtual-Machine org.gnome.Ptyxis[6521]: MESA: error: ZINK: failed to choose pdev
+2026-12-04T02:42:53.909275+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T02:43:23.159819+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T02:53:10.619659+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T02:53:11.038144+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T02:58:11.041795+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T02:58:13.465663+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T02:58:13.546553+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T02:58:14.286038+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T04:03:20.254336+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T04:07:19.422218+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T04:07:19.478387+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T04:08:33.847468+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T04:08:35.502704+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T04:08:37.166020+02:00 nouran-Virtual-Machine gnome-shell[3840]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-12-04T04:09:47.232336+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T04:18:26.673487+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T04:18:27.871026+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T04:53:29.806532+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-04T05:28:31.277525+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-05T22:55:50.374912+02:00 nouran-Virtual-Machine systemd[1]: apport-autoreport.path - Process error reports when automatic reporting is enabled (file watch) skipped, unmet condition check ConditionPathExists=/var/lib/apport/autoreport
+2026-12-05T22:55:50.374945+02:00 nouran-Virtual-Machine systemd[1]: apport-autoreport.timer - Process error reports when automatic reporting is enabled (timer based) skipped, unmet condition check ConditionPathExists=/var/lib/apport/autoreport
+2026-12-05T22:55:50.377028+02:00 nouran-Virtual-Machine kernel: RAS: Correctable Errors collector initialized.
+2026-12-05T22:55:51.610817+02:00 nouran-Virtual-Machine snapd[1073]: stateengine.go:161: state ensure error: Get "https://api.snapcraft.io/api/v1/snaps/sections": dial tcp: lookup api.snapcraft.io on 127.0.0.53:53: server misbehaving
+2026-12-05T22:56:01.674337+02:00 nouran-Virtual-Machine systemd[1483]: /usr/lib/systemd/user/spice-vdagent.service:23: Unknown key 'StandardError' in section [Install], ignoring.
+2026-12-05T22:56:02.426448+02:00 nouran-Virtual-Machine wireplumber[1539]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+2026-12-05T22:56:05.765404+02:00 nouran-Virtual-Machine gsd-sharing[1768]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+2026-12-05T22:56:06.228089+02:00 nouran-Virtual-Machine gsd-usb-protection[1775]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+2026-12-05T22:56:06.311239+02:00 nouran-Virtual-Machine gnome-shell[1655]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2026-12-05T22:56:18.758616+02:00 nouran-Virtual-Machine systemd[2370]: /usr/lib/systemd/user/spice-vdagent.service:23: Unknown key 'StandardError' in section [Install], ignoring.
+2026-12-05T22:56:21.167279+02:00 nouran-Virtual-Machine gnome-session-service[2632]: Could not create transient scope for PID 2830: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-12-05T22:56:21.512529+02:00 nouran-Virtual-Machine gsd-sharing[2843]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+2026-12-05T22:56:21.831916+02:00 nouran-Virtual-Machine gsd-usb-protection[2854]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+2026-12-05T22:56:21.872831+02:00 nouran-Virtual-Machine kernel: audit: type=1400 audit(1796504181.871:264): apparmor="DENIED" operation="mount" class="mount" info="failed mntpnt match" error=-13 profile="fusermount3" name="/" pid=3107 comm="fusermount3" flags="rw, rprivate"
+2026-12-05T22:56:22.295851+02:00 nouran-Virtual-Machine gnome-shell[2663]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2026-12-05T22:56:26.654509+02:00 nouran-Virtual-Machine gnome-shell[3578]: Errors from xkbcomp are not fatal to the X server
+2026-12-05T22:56:26.719007+02:00 nouran-Virtual-Machine gnome-initial-setup[2993]: MESA: error: ZINK: failed to choose pdev
+2026-12-05T22:56:26.740196+02:00 nouran-Virtual-Machine gsd-xsettings[3579]: Failed to get current UI scaling factor: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Name "org.gnome.Mutter.X11" does not exist
+2026-12-05T22:56:26.908186+02:00 nouran-Virtual-Machine gnome-shell[3595]: libEGL warning: DRI3 error: Could not get DRI3 device
+2026-12-05T22:56:40.295291+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-05T22:56:40.363800+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-05T22:56:40.449842+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-05T22:56:40.543988+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-05T22:56:40.616425+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-05T22:56:40.684241+02:00 nouran-Virtual-Machine systemd[1]: Failed to start whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-05T22:57:07.023884+02:00 nouran-Virtual-Machine org.gnome.Ptyxis[4362]: MESA: error: ZINK: failed to choose pdev
+2026-12-05T22:57:45.391055+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-05T23:00:43.423809+02:00 nouran-Virtual-Machine kernel: audit: type=1400 audit(1796504443.422:267): apparmor="DENIED" operation="getattr" class="file" info="Failed name lookup - disconnected path" error=-13 profile="unprivileged_userns" name="" pid=4586 comm="systemd-detect-" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+2026-12-05T23:00:49.841393+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-05T23:12:40.240538+02:00 nouran-Virtual-Machine apt.systemd.daily[5941]: tar: Exiting with failure status due to previous errors
+2026-12-05T23:12:43.723969+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-05T23:12:53.830515+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-05T23:12:58.291065+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-05T23:14:49.942449+02:00 nouran-Virtual-Machine gsd-sharing[2843]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+2026-12-05T23:44:13.654611+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T00:33:42.493845+02:00 nouran-Virtual-Machine firefox_firefox.desktop[19056]: MESA: error: ZINK: failed to choose pdev
+2026-12-06T01:06:10.029526+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T02:55:39.929728+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T02:55:41.369246+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T02:56:08.048528+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T02:56:09.282846+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T02:56:32.657039+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T02:56:32.770831+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T02:56:32.870998+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T03:06:36.260163+02:00 nouran-Virtual-Machine snapd[4858]: stateengine.go:171: state ensure error: Post "https://api.snapcraft.io/v2/snaps/refresh": tls: failed to verify certificate: x509: certificate is valid for mediarouter.home, mediarouter1.home, mediarouter2.home, mediarouter3.home, not api.snapcraft.io
+2026-12-06T04:41:43.979201+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T22:50:21.049067+02:00 nouran-Virtual-Machine systemd[1]: apport-autoreport.path - Process error reports when automatic reporting is enabled (file watch) skipped, unmet condition check ConditionPathExists=/var/lib/apport/autoreport
+2026-12-06T22:50:21.049098+02:00 nouran-Virtual-Machine systemd[1]: apport-autoreport.timer - Process error reports when automatic reporting is enabled (timer based) skipped, unmet condition check ConditionPathExists=/var/lib/apport/autoreport
+2026-12-06T22:50:21.058121+02:00 nouran-Virtual-Machine kernel: RAS: Correctable Errors collector initialized.
+2026-12-06T22:50:22.352776+02:00 nouran-Virtual-Machine snapd[1069]: stateengine.go:171: state ensure error: Get "https://api.snapcraft.io/api/v1/snaps/sections": dial tcp: lookup api.snapcraft.io on 127.0.0.53:53: server misbehaving
+2026-12-06T22:50:32.028976+02:00 nouran-Virtual-Machine systemd[1442]: /usr/lib/systemd/user/spice-vdagent.service:23: Unknown key 'StandardError' in section [Install], ignoring.
+2026-12-06T22:50:32.567872+02:00 nouran-Virtual-Machine wireplumber[1499]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+2026-12-06T22:50:35.810991+02:00 nouran-Virtual-Machine gsd-sharing[1733]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+2026-12-06T22:50:36.289952+02:00 nouran-Virtual-Machine gsd-usb-protection[1735]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+2026-12-06T22:50:36.368171+02:00 nouran-Virtual-Machine gnome-shell[1628]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2026-12-06T22:50:39.504332+02:00 nouran-Virtual-Machine gnome-shell[1628]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-12-06T22:50:46.946822+02:00 nouran-Virtual-Machine systemd[2327]: /usr/lib/systemd/user/spice-vdagent.service:23: Unknown key 'StandardError' in section [Install], ignoring.
+2026-12-06T22:50:49.177650+02:00 nouran-Virtual-Machine gnome-session-service[2604]: Could not create transient scope for PID 2794: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-12-06T22:50:49.556347+02:00 nouran-Virtual-Machine gsd-sharing[2821]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+2026-12-06T22:50:49.882728+02:00 nouran-Virtual-Machine gsd-usb-protection[2825]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+2026-12-06T22:50:49.892109+02:00 nouran-Virtual-Machine gnome-shell[2616]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2026-12-06T22:50:49.958356+02:00 nouran-Virtual-Machine kernel: audit: type=1400 audit(1796590249.957:264): apparmor="DENIED" operation="mount" class="mount" info="failed mntpnt match" error=-13 profile="fusermount3" name="/" pid=3095 comm="fusermount3" flags="rw, rprivate"
+2026-12-06T22:50:55.224275+02:00 nouran-Virtual-Machine gnome-shell[3616]: Errors from xkbcomp are not fatal to the X server
+2026-12-06T22:50:55.291872+02:00 nouran-Virtual-Machine gnome-initial-setup[2976]: MESA: error: ZINK: failed to choose pdev
+2026-12-06T22:50:55.313092+02:00 nouran-Virtual-Machine gsd-xsettings[3617]: Failed to get current UI scaling factor: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Name "org.gnome.Mutter.X11" does not exist
+2026-12-06T22:50:55.510892+02:00 nouran-Virtual-Machine gnome-shell[3624]: libEGL warning: DRI3 error: Could not get DRI3 device
+2026-12-06T22:50:57.931234+02:00 nouran-Virtual-Machine org.gnome.Ptyxis[3695]: MESA: error: ZINK: failed to choose pdev
+2026-12-06T22:51:11.370805+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T22:51:11.445347+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T22:51:11.531912+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T22:51:11.623317+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T22:51:11.723292+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T22:51:11.809360+02:00 nouran-Virtual-Machine systemd[1]: Failed to start whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T22:55:09.557330+02:00 nouran-Virtual-Machine kernel: audit: type=1400 audit(1796590509.555:267): apparmor="DENIED" operation="getattr" class="file" info="Failed name lookup - disconnected path" error=-13 profile="unprivileged_userns" name="" pid=4546 comm="systemd-detect-" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+2026-12-06T23:13:08.712727+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T23:13:18.163637+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T23:13:18.229977+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T23:13:19.175812+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-06T23:35:16.036092+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-07T00:02:23.677423+02:00 nouran-Virtual-Machine firefox_firefox.desktop[7704]: MESA: error: ZINK: failed to choose pdev
+2026-12-07T00:22:33.710597+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-07T00:22:37.818544+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-07T00:22:37.919999+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-07T00:23:24.110151+02:00 nouran-Virtual-Machine systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+the number of error is: 122 reports/error_report.txt
